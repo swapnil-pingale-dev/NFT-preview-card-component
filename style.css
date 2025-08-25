@@ -101,7 +101,7 @@ h1 {
 }
 
 h1:hover,
-.author-name a:hover {
+.creator-name a:hover {
   color: var(--cyan-400);
   cursor: pointer;
 }
@@ -110,11 +110,11 @@ p {
   line-height: 140%;
 }
 
-.text-color {
+.text-muted {
   color: var(--blue-500);
 }
 
-.info-group {
+.nft-stats {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -122,24 +122,24 @@ p {
   border-block-end: 0.1rem solid var(--blue-800);
 }
 
-.text-cyan {
+.text-accent {
   color: var(--cyan-400);
   font-weight: var(--fw-regular);
 }
 
-.inner-group {
+.stat-item {
   display: flex;
   align-items: center;
   gap: 0.5rem;
 }
 
-.author-group {
+.creator-info {
   display: flex;
   align-items: center;
   gap: 1rem;
 }
 
-.author-group img {
+.creator-info img {
   aspect-ratio: 1/1;
   object-fit: cover;
   width: 3.5rem;
@@ -148,7 +148,7 @@ p {
   outline: 0.1rem solid var(--white);
 }
 
-.author-name a {
+.creator-name a {
   text-decoration: none;
   color: var(--white);
   transition: color 0.3s ease;
